@@ -465,7 +465,7 @@ document.addEventListener('DOMContentLoaded', () => {
             'Tralalero Tralala', 'Tralalita Tralala', 'Trenostruzzo Turbo 3000',
             'Trenotubo Axolotrico 9000', 'Trippi Troppi Troppa Trippa', 'Tukanno Bananno',
             'Unclito Samito', 'Urubini Flamenguini', 'Vampira Cappucina', 'Yeti Claus', 'Vampi Ribbitini',
-            'Mummelo Bandello', 'Mortaruga', 'Candi Corni','Slushi Huski', 'Skul Skuli Skuli'
+            'Mummelo Bandello', 'Mortaruga', 'Candi Corni','Slushi Huski', 'Skul Skuli Skuli', 'Santa Corni', 'Frognog', 'Nutcracker'
         ],
         Secret: [
             '1x1x1x1', '25', '67', 'Abyssaloco', 'Agarrini la Palini', 'Antonio',
@@ -550,7 +550,8 @@ document.addEventListener('DOMContentLoaded', () => {
             'Lavamanta', 'Lionello Casarello', 'Draculino', 'Los Treaters', 'Fangaro Lupino', 'Oni Oni Panda', 'Sammyni Spookyni', 'Phoenix', 'Candi Corni', 'Grim Cheese', 'Zombie Bowl', 'Bananito Skelito', 'bat-in-the-Box', 
             'Boo Boo Rocket', 'Flying Dutchman', 'Dragon Skeletonini', 'Chicken Zombie', 'Tosto Dino', 'Cobra Gelato', 'Skelly and Coffy', 'Medusini and Demonini', 'Arca Bros', 'Co Co Co Sahur', 'Skooter Skelly', 'Money Money Cat',
             'Fang Fang Draculang', 'Pum Pum Pum', 'Spooky Spooky Sahur', 'Spooketti Tualetti', 'Puppetmaster', 'Scorpi Inferni', 'Jacko Jakat', 'Spooky Kart', 'Scarino Crowino', 'Balloon Baboon', 'Bling Luming', 'Spinny Hammy', 'Fang Fang Draculang', 
-            'Jolly Jolly Sahur','Spinny Bros', 'Tang Bros', 'Nacho Bros', 'Tic Bros', 'Scorpi Bros', 'Machine Bros', 'Sammyni Bros', 'Cabin Bros', 'Scary Bros', 'Papafrito', 'Kitsune', 'Ball Bros', 'Timmy Bros', 'Puffin Muffin'
+            'Jolly Jolly Sahur','Spinny Bros', 'Tang Bros', 'Nacho Bros', 'Tic Bros', 'Scorpi Bros', 'Machine Bros', 'Sammyni Bros', 'Cabin Bros', 'Scary Bros', 'Papafrito', 'Kitsune', 'Ball Bros', 'Timmy Bros', 'Puffin Muffin', 'Bird Bros',
+            'Los Keymen', 'Keyman', 'Torrtuginni Festivini', 'Gingee and Tree', 'Tang Tang Krampulang', 'X-Mas Spirit', 'Jolly Moby', 'Krampus'
         ],
         OG: [
             'Headless Horseman', 'John Pork', 'Meowl', 'Skibidi Toilet',
@@ -624,7 +625,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'Lavamanta', 'Lionello Casarello', 'Draculino', 'Oni Oni Panda', 'Sammyni Spookyni', 'Phoenix', 'Boo Boo Rocket', 'Flying Dutchman', 'Dragon Skeletonini', 'Tosto Dino', 'Cobra Gelato', 'Skelly and Coffy', 
         'Medusini and Demonini', 'Arca Bros','Fang Fang Draculang', 'Pum Pum Pum', 'Spooky Spooky Sahur', 'Spooketti Tualetti', 'Puppetmaster', 'Scorpi Inferni', 'Jacko Jakat', 'Spooky Kart', 'Scarino Crowino', 'Balloon Baboon', 
         'Bling Luming', 'Spinny Hammy', 'Fang Fang Draculang','Jolly Jolly Sahur', 'Noobini Santanini', 'Spinny Bros', 'Tang Bros', 'Nacho Bros', 'Tic Bros', 'Scorpi Bros', 'Machine Bros', 'Sammyni Bros', 'Cabin Bros', 'Scary Bros',
-        'Papafrito', 'Kitsune', 'Ball Bros', 'Timmy Bros', 'Puffin Muffin'
+        'Papafrito', 'Kitsune', 'Ball Bros', 'Timmy Bros', 'Puffin Muffin', 'Bird Bros', 'Los Keymen', 'Keyman', 'Torrtuginni Festivini', 'Gingee and Tree', 'Tang Tang Krampulang', 'X-Mas Spirit', 'Jolly Moby', 'Krampus'
     ];
 
 
